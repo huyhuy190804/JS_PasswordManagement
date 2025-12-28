@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PassGuard</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="page">
+    <div class="container">
+        <div class="header">
+            <div class="header__info">
+                <h1 class="header__title">PassGuard</h1>
+                <p class="header__subtitle">
+                    Lưu trữ mật khẩu an toàn trên trình duyệt
+                </p>
+            </div>
+
+            <button id="add-btn" class="button button--primary">
+                <i class="fa-solid fa-plus"></i>
+                Thêm Tài Khoản
+            </button>
+        </div>
+        <div class="search card" id="search">
+            <i class="fa-solid fa-search search__icon"></i>
+            <input type="text"id="search-input" class="search__input" placeholder="Tìm kiếm trang web hoặc tên đăng nhập...">
+        </div>
+        <div id="password-list" class="password-list">
+        </div>
+        <div class="empty" id="empty-state">
+            <img src="key-solid-full.svg" class="empty__icon">
+            <p class="empty__title">Danh sách trống</p>
+            <p class="empty__text">
+                Vui lòng thêm tài khoản để bắt đầu quản lý.
+            </p>
+        </div>
+
+    </div>
+    <dialog class="modal" id="form-dialog">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h2 class="modal__title">Thêm Tài Khoản Mới</h2>
+                <button class="modal__close" id="modal-close-btn">
+                    <i class="fa-solid fa-times"></i>
+                </button>
+            </div>
+
+            <form class="form">
+                <div class="form__group">
+                    <label class="form__label">Tên Trang Web</label>
+                    <input type="text" class="form__input" placeholder="Ví dụ: Facebook, Github..." id="website-input">
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label">Tên Đăng Nhập</label>
+                    <input type="text" class="form__input" placeholder="Email hoặc Username" id="username-input">
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label">Mật Khẩu</label>
+                    <div class="form__password">
+                        <input type="password" class="form__input form__input--mono" placeholder="Nhập mật khẩu"
+                            id="password-input">
+                        <button type="button" class="form__eye">
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form__actions">
+                    <button type="button" class="button button--secondary" id="close-btn">Thoát</button>
+                    <button type="submit" class="button button--primary" id="save-btn">Lưu Dữ Liệu</button>
+                </div>
+            </form>
+        </div>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+
+</html>
